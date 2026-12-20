@@ -1,0 +1,9 @@
+# JANGAN pernah mengunggah data mahasiswa ke GitHub (repo Pages bersifat publik)
+*.xlsx
+*.xls
+*.csv
+*.ods
+*.pdf
+.DS_Store
+Thumbs.db
+node_modules/
